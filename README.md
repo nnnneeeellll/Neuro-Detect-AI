@@ -13,6 +13,27 @@
 
 NeuroDetect AI is a comprehensive medical analysis platform that leverages deep learning to assist in the detection of neurological conditions. The system provides fast, accurate analysis with professional PDF reports.
 
+
+### Home Page of the System :
+<img width="1082" height="487" alt="image" src="https://github.com/user-attachments/assets/a4b0f07d-6a6e-4a64-8848-466b5519d009" />
+<img width="1081" height="364" alt="image" src="https://github.com/user-attachments/assets/b7511306-35e9-4b1a-b801-0d30005cd4ce" />
+<img width="1081" height="408" alt="image" src="https://github.com/user-attachments/assets/b7f114b9-a499-444d-a0ec-3191c9817724" />
+
+### Disease Detection Page :
+<img width="1078" height="494" alt="image" src="https://github.com/user-attachments/assets/08f6d5a6-08cd-4523-a02a-1d2be095d98f" />
+<img width="1078" height="446" alt="image" src="https://github.com/user-attachments/assets/13c3729d-63c8-4084-bdf0-2a4d75726304" />
+
+### Model Input Pages :
+<img width="1081" height="315" alt="image" src="https://github.com/user-attachments/assets/13d4822b-60b7-495b-bbc9-f4f464114a25" />
+<img width="1081" height="258" alt="image" src="https://github.com/user-attachments/assets/3e7d095f-ebb7-43d8-8ff9-fc1d45ec21d3" />
+<img width="1081" height="474" alt="image" src="https://github.com/user-attachments/assets/e18848b2-0bfe-43fb-9aca-e101f351a8cb" />
+<img width="1081" height="489" alt="image" src="https://github.com/user-attachments/assets/bdd0e56b-33c4-4eb6-828a-b6a332043f4d" />
+
+### Output:
+<img width="1081" height="491" alt="image" src="https://github.com/user-attachments/assets/3f56656a-b900-4897-a089-de126f124e9c" />
+
+
+
 ### Supported Conditions:
 - 🧠 **Brain Tumor Detection** - MRI image analysis
 - 🧬 **Alzheimer's Disease** - Brain scan classification  
