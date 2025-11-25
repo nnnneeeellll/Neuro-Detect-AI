@@ -287,7 +287,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 If you encounter any issues or have questions:
 - Open an [Issue](https://github.com/YOUR-USERNAME/neurodetect-ai/issues)
-- Email: your.email@example.com
+- Email: neelsahasrabudhe@gmail.com
 
 ---
 
